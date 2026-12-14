@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://murzzsite.github.io/mantula-massazh/sitemap.xml
