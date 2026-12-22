@@ -92,3 +92,4 @@
 
 .blog { --ff-head: var(--h, Georgia, serif); }
 @media (max-width: 640px) { .b-table table { table-layout: fixed; font-size: 13px; } .b-table th, .b-table td { white-space: normal; overflow-wrap: anywhere; padding: 8px; } }
+@media (max-width:640px){.b-table th:first-child,.b-table td:first-child{width:44%}.b-table th:nth-child(2),.b-table td:nth-child(2){width:25%}.b-table th:last-child,.b-table td:last-child{width:31%}}
