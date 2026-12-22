@@ -1,0 +1,42 @@
+{
+  "siteName": "Наталия Мантула",
+  "siteUrl": "https://murzzsite.github.io/mantula-massazh",
+  "lang": "ru",
+  "repo": "murzzsite/mantula-massazh",
+  "ref": "EG2K8K6D7P",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Массаж и уход за собой",
+  "blogDescription": "Как выбрать формат, узнать условия и записаться в мастерскую Наталии Мантула в Москве.",
+  "homeTitle": "О сеансах и записи",
+  "author": {
+    "name": "Наталия Мантула",
+    "jobTitle": "владелица массажной мастерской",
+    "type": "Person"
+  },
+  "ctaTitle": "Хотите выбрать время?",
+  "ctaText": "Пробные сеансы для новых клиентов. Согласуйте формат и стоимость заранее.",
+  "ctaButton": "Записаться",
+  "ctaUrl": "/#book",
+  "disclaimer": "Материал знакомит с форматом услуг, не заменяет консультацию врача и не является медицинской рекомендацией.",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html",
+    "/voprosy.html",
+    "/presentation.html"
+  ],
+  "indexNowKey": "6446b240a8e8f56144477f0a35d28985",
+  "previewSecret": "d9735e583cff5343",
+  "theme": {
+    "accent": "var(--coffee)",
+    "surface": "var(--foam)",
+    "ink": "var(--ink)",
+    "text": "var(--ink)",
+    "bg": "var(--milk)",
+    "accent-soft": "var(--soft)",
+    "soft": "#675345",
+    "line": "#d0bfae"
+  }
+}
