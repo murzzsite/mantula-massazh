@@ -19,7 +19,7 @@
   "ctaUrl": "/#book",
   "disclaimer": "Материал знакомит с форматом услуг, не заменяет консультацию врача и не является медицинской рекомендацией.",
   "telegramNotify": false,
-  "cadenceDays": 7,
+  "cadenceDays": 3,
   "homeLatest": 3,
   "staticPages": [
     "/",
