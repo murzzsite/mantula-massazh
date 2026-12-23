@@ -1,7 +1,15 @@
 {
   "site": "https://murzzsite.github.io/mantula-massazh",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "awaiting": [
+    {
+      "slug": "chto-utochnit-pered-zapisyu-na-massazh",
+      "path": "articles/chto-utochnit-pered-zapisyu-na-massazh.md",
+      "title": "Что уточнить при записи на массаж",
+      "description": "Перед визитом в массажную мастерскую можно заранее выяснить организационные детали, чтобы спокойно выбрать подходящий формат и время.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/mantula-massazh/blog/preview/4cd16ac1b8b3/chto-utochnit-pered-zapisyu-na-massazh/"
+    },
     {
       "slug": "pervyi-massazh-kak-vybrat-format",
       "path": "articles/pervyi-massazh-kak-vybrat-format.md",
