@@ -65,14 +65,6 @@
       "description": "Расскажите о предыдущем опыте и предпочтениях; согласуйте формат нового визита.",
       "reading_time": "2 мин чтения",
       "preview_url": "https://massagnaya.ru/blog/preview/4c52de264afe/ny2027-08/"
-    },
-    {
-      "slug": "pervyi-massazh-kak-vybrat-format",
-      "path": "articles/pervyi-massazh-kak-vybrat-format.md",
-      "title": "Первый массаж в мастерской: как выбрать формат и записаться",
-      "description": "Стоимость, длительность и запись на первый массаж тела и лица в мастерской Наталии Мантула в Москве.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://massagnaya.ru/blog/preview/f2cf389d445d/pervyi-massazh-kak-vybrat-format/"
     }
   ],
   "scheduled": [],
@@ -81,6 +73,12 @@
       "slug": "chto-utochnit-pered-zapisyu-na-massazh",
       "title": "Что уточнить при записи на массаж",
       "url": "https://massagnaya.ru/blog/chto-utochnit-pered-zapisyu-na-massazh/",
+      "date": "2026-12-28"
+    },
+    {
+      "slug": "pervyi-massazh-kak-vybrat-format",
+      "title": "Первый массаж в мастерской: как выбрать формат и записаться",
+      "url": "https://massagnaya.ru/blog/pervyi-massazh-kak-vybrat-format/",
       "date": "2026-12-28"
     }
   ]
