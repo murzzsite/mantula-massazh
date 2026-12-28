@@ -5,7 +5,8 @@ slug: chto-utochnit-pered-zapisyu-na-massazh
 h1: "Что уточнить при записи на массаж"
 category: "Запись и подготовка"
 author: "Наталия Мантула"
-status: draft
+status: published
+date: 2026-12-28
 notified: false
 ---
 
