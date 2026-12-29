@@ -5,6 +5,18 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/EG2K8K6D7P'
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
   const safe = fn => { try { fn(); } catch (e) { console.error(e); } };
 
+  // Маркер только для переходов по ссылке из поста о первом визите.
+  // Не переносим произвольные параметры, данные посетителя и реферер.
+  const campaign = new URLSearchParams(location.search);
+  const fromVisitPost = campaign.get('utm_source') === 'telegram'
+    && campaign.get('utm_medium') === 'organic'
+    && campaign.get('utm_campaign') === 'pervyi_vizit';
+  if (fromVisitPost && location.pathname.replace(/\/$/, '') === '/blog/pervyi-massazh-kak-vybrat-format') {
+    $$('a[href="/#book"]').forEach(link => {
+      link.href = '/?utm_source=telegram&utm_medium=organic&utm_campaign=pervyi_vizit#book';
+    });
+  }
+
   // Линии в первом экране: под рукой расправляются, потом понемногу возвращаются
   safe(() => {
     const cv = $('#strands'), ctx = cv.getContext('2d');
@@ -125,6 +137,9 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/EG2K8K6D7P'
       if (!data.name.trim() || !data.phone.trim()) { status.textContent = 'Заполните имя и контакт.'; return; }
       if (!data.consent) { status.textContent = 'Отметьте согласие на обработку данных.'; return; }
       delete data.consent; delete data._gotcha;
+      if (fromVisitPost) {
+        data.comment = [data.comment, 'Переход по ссылке из Telegram · Первый визит'].filter(Boolean).join('\n\n');
+      }
       btn.disabled = true; status.textContent = 'Отправляем заявку...';
       try {
         const r = await fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
