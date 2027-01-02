@@ -157,7 +157,16 @@ function page({ title, description, canonical, robots, ogImage, ogType = 'websit
 ${ogImage ? `<meta property="og:image" content="${ogImage}">` : `<meta property="og:image" content="${SITE}/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Наталия Мантула. Массаж тела и лица в Москве">`}
+<meta property="og:image:alt" content="Наталия Мантула. Массаж тела и лица в Москве">`}${ogImage === SITE + "/img/portrait.jpg" ? `
+<meta property="og:image:width" content="720">
+<meta property="og:image:height" content="893">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Наталия Мантула, массажист">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="${esc(ogImage)}">
+<meta name="twitter:image:alt" content="Наталия Мантула, массажист">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(description)}">` : ""}
 <link rel="alternate" type="application/rss+xml" title="${esc(CFG.siteName)} — блог" href="${SITE}/feed.xml">
 ${themeColor}
 ${headLinks}
