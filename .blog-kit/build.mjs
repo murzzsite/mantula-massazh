@@ -253,7 +253,12 @@ function prepare(a) {
 published.forEach(prepare);
 
 function renderArticle(a, { preview = false } = {}) {
-  const { html, toc } = prepare(a);
+  const { html: sourceHtml, toc } = prepare(a);
+  let html = sourceHtml;
+  // Preserve the lead and skip an exact plain-text copy at the start of the body.
+  const intro = esc(a.fm.description || '');
+  const first = '<p>' + intro + '</p>';
+  if (intro.length >= 45 && html.startsWith(first)) html = html.slice(first.length).trimStart();
   const rt = a.fm.reading_time;
   const url = `${SITE}/blog/${a.slug}/`;
   const h1 = a.fm.h1 || a.fm.title;
